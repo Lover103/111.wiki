@@ -3,19 +3,19 @@ Sort: 1
 Toc: 0
 */
 
-###**AppCan移动开发平台 **
-** 自主研发　国内首创　混合开发　跨平台适配**
+###AppCan移动开发平台
+自主研发　国内首创　混合开发　跨平台适配
 1.![](http://newdocx.appcan.cn/docximg/122607h2015y2y27t.jpg)
 
-[![](http://newdocx.appcan.cn/docximg/113954d2014e9h31o.png)AppCan.cn 平台概述](http://newdocx.appcan.cn/newdocx/docx?type=1231_1229 "AppCan.cn 平台概述")
+1.[![](http://newdocx.appcan.cn/docximg/113954d2014e9h31o.png)AppCan.cn 平台概述](http://newdocx.appcan.cn/newdocx/docx?type=1231_1229 "AppCan.cn 平台概述")
 [![](http://newdocx.appcan.cn/docximg/114739n2014q9w31p.png)AppCan.cn 平台特色](http://newdocx.appcan.cn/newdocx/docx?type=1232_1229 "AppCan.cn 平台特色")
 
 
-------------
-###**做好中流砥柱　降低开发门槛**
+***
+
+###做好中流砥柱　降低开发门槛
 ###让移动开发再简单一点
 1.  ![](http://newdocx.appcan.cn/docximg/103933w2015w3g14l.png)
- 
 ###**Hybrid应用引擎**
 ###### 1、支持Hybrid混合应用开发模式，集合WebApp和NativeApp两者优势。
 ###### 2、提供丰富的插件调用功能,插件仓库包含系统类、UI界面类、网络类、多媒体类、第三方扩展类。
@@ -42,7 +42,7 @@ Toc: 0
  |  appcan_treeview</br>Treeview 树状列表组件 |appcan_optionList</br>带操作选项的列表组件  | 　 |
  
 
-### 　　　　　　　　　　　　　　　　　　　　　　　 **开发工具IDE**
+###**开发工具IDE**
  |  |  | |
  | ------------ | ------------ |
  | **海**量UI空间、UI模板及JS框架，通过人性化</br>的向导帮助您快速创建App|  **强**大的模拟器及真机调试功能 |**云**端代码同步、云端编译、云端加密、</br>多人协同开发、 自动生成安装包 、 支</br>持上传到安卓和苹果应用商店
