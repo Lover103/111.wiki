@@ -5,8 +5,10 @@ Toc: 0
 
 ###**AppCan移动开发平台 **
 ** 自主研发　国内首创　混合开发　跨平台适配**
-1. 　![](http://newdocx.appcan.cn/docximg/122607h2015y2y27t.jpg)
-1. 　　　　　　[![](http://newdocx.appcan.cn/docximg/113954d2014e9h31o.png)AppCan.cn 平台概述](http://newdocx.appcan.cn/newdocx/docx?type=1231_1229 "AppCan.cn 平台概述")　　　　　　　  [![](http://newdocx.appcan.cn/docximg/114739n2014q9w31p.png)AppCan.cn 平台特色](http://newdocx.appcan.cn/newdocx/docx?type=1232_1229 "AppCan.cn 平台特色")
+1.![](http://newdocx.appcan.cn/docximg/122607h2015y2y27t.jpg)
+
+[![](http://newdocx.appcan.cn/docximg/113954d2014e9h31o.png)AppCan.cn 平台概述](http://newdocx.appcan.cn/newdocx/docx?type=1231_1229 "AppCan.cn 平台概述")
+[![](http://newdocx.appcan.cn/docximg/114739n2014q9w31p.png)AppCan.cn 平台特色](http://newdocx.appcan.cn/newdocx/docx?type=1232_1229 "AppCan.cn 平台特色")
 
 
 ------------
