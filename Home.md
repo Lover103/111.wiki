@@ -2,23 +2,19 @@
 Sort: 1
 Toc: 0
 */
-### 　　　　　　　　　　　　　　　　　　　　**AppCan移动开发平台 **
-　　　　　　　　　　　　　　　　　　　** 自主研发　国内首创　混合开发　跨平台适配**
+
+###**AppCan移动开发平台 **
+** 自主研发　国内首创　混合开发　跨平台适配**
 1. 　![](http://newdocx.appcan.cn/docximg/122607h2015y2y27t.jpg)
-
-
 1. 　　　　　　[![](http://newdocx.appcan.cn/docximg/113954d2014e9h31o.png)AppCan.cn 平台概述](http://newdocx.appcan.cn/newdocx/docx?type=1231_1229 "AppCan.cn 平台概述")　　　　　　　  [![](http://newdocx.appcan.cn/docximg/114739n2014q9w31p.png)AppCan.cn 平台特色](http://newdocx.appcan.cn/newdocx/docx?type=1232_1229 "AppCan.cn 平台特色")
-
-　
-
 
 
 ------------
-### 　　　　　　　　　　　　　　　　　　　　**做好中流砥柱　降低开发门槛**
-### 　　　　　　　　　　　　　　　　　　　　　让移动开发再简单一点
+###**做好中流砥柱　降低开发门槛**
+###让移动开发再简单一点
 1.  ![](http://newdocx.appcan.cn/docximg/103933w2015w3g14l.png)
  
- ### 　　　　　　　　　　　　　　　　　　　　**Hybrid应用引擎**
+###**Hybrid应用引擎**
 ###### 1、支持Hybrid混合应用开发模式，集合WebApp和NativeApp两者优势。
 ###### 2、提供丰富的插件调用功能,插件仓库包含系统类、UI界面类、网络类、多媒体类、第三方扩展类。
 ###### 3、 自定义Native插件扩展机制，以满足开发者的定制需求，也可以提交至插件仓库给大众分享。
@@ -27,7 +23,7 @@ Toc: 0
 ###### 6、 统计分析，实时的运营数据统计及分析。也可以实现自定义事件统计，无限扩展分析维度。
 
 
-### 　　　　　　　　　　　　　　　　　　　　　　　**JS SDK**
+###**JS SDK**
 
   | appcan_JSSDK  |  窗口管理 | 应用管理  |网络  |事件 Events与设备Device |数据存储|
 | ------------ | ------------ | ------------ | |||
@@ -63,9 +59,7 @@ Toc: 0
 　　　　　　　　　　　　　　　　　　　　　 [![](/docImg/1229/IDE3.3&#40;1&#41;.png)](http://newdocx.appcan.cn/newdocx/docx?type=1236_1234)
 
 ------------
-### 　　　　　　　　　　　　　　　　　　　　　　　　**开发文档**
- 
-
+###**开发文档**
 1. [![](http://newdocx.appcan.cn/docximg/120450g2014q9d31h.png)Widget 插件扩展机制](http://newdocx.appcan.cn/newdocx/docx?type=1365_1291 "Widget 插件扩展机制")[![](http://newdocx.appcan.cn/docximg/120425m2014g9m31a.png)AndroidNative插件扩展](http://newdocx.appcan.cn/newdocx/docx?type=1366_1291 "Android Native插件扩展机制")[![](http://newdocx.appcan.cn/docximg/120415f2014b9k31t.png)iOSNative插件扩展](http://newdocx.appcan.cn/newdocx/docx?type=1367_1291 "iOS Native插件扩展机制")
 1. [![](http://newdocx.appcan.cn/docximg/120354p2014c9k31g.png)自定义插件上传指南 ](http://newdocx.appcan.cn/newdocx/docx?type=1382_1291 "自定义插件上传指南")　[![](http://newdocx.appcan.cn/docximg/120340o2014o9q31t.png)iOS发布证书申请文档](http://newdocx.appcan.cn/newdocx/docx?type=1297_1291 "iOS发布证书申请文档")　[![](http://newdocx.appcan.cn/docximg/120305g2014s9t31w.png)推送操作使用文档](http://newdocx.appcan.cn/newdocx/docx?type=1307_1291 "推送操作使用文档")
 ------------
@@ -75,20 +69,3 @@ Toc: 0
 <p class="text-center" > <a style="color:#fff"class="btn btn-primary btn-lg" href="http://dashboard.appcan.cn/register" role="button">免费注册，快速体验</a>
 </p>
 　
-　
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-　　
